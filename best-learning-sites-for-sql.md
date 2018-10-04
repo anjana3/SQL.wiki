@@ -17,3 +17,7 @@ https://www.tutorialrepublic.com/sql-tutorial/sql-subqueries.php
 (to **install** best **mysql** in **ubuntu**)
 
 https://www.linode.com/docs/databases/mysql/install-and-configure-mysql-workbench-on-ubuntu/
+
+(online **sql** **format** **converter**)
+
+> http://www.dpriver.com/pp/sqlformat.htm
