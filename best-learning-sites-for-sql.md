@@ -21,3 +21,6 @@ https://www.linode.com/docs/databases/mysql/install-and-configure-mysql-workbenc
 (online **sql** **format** **converter**)
 
 > http://www.dpriver.com/pp/sqlformat.htm
+
+
+> https://www.dofactory.com/sql/where-isnull
